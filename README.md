@@ -14,7 +14,7 @@ This CSV must include inputs: time_s, surfactant wt.% columns, nanoparticle_al2o
 Outputs: bubble_count_per_mm², mean/SD bubble area, radii (Ravg/Rrms/R21/R32), v/w, lamella_thickness_mm, half_life_s.
 Train the model (if needed).
 
-Run the simulator
+# Run the simulator
 
 Open notebooks/foam/foam_inputs_to_image_with_model.ipynb.
 It will auto-detect data/foam H5s and load foam_training_table_with_nano.csv + foam_rfr.pkl.
