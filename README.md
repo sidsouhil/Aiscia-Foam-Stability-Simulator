@@ -1,8 +1,8 @@
 # Aiscia Foam Stability Simulator
 
-#Getting Started (Simulator Runbook)
+# Getting Started (Simulator Runbook)
 
-#Download data
+# Download data
 
 Grab the Drive folder from https://drive.google.com/drive/folders/1yv3cSJiI7Sge4IkjKMYtp4lowY44Q0A7?usp=drive_link.
 Place its contents at: /DTMicroscope/data/foam/
